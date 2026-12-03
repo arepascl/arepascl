@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=D4A24C&center=true&vCenter=true&width=600&height=60&lines=Hola%2C+soy+Frank;Recepcionista+y+programador;Bienvenido+a+mi+GitHub" alt="Hola, soy Frank · Recepcionista y programador" />
 
-🏨 **Recepcionista de hotel** &nbsp;·&nbsp; 💻 **Estudiante de DAM** &nbsp;·&nbsp; 📍 España
+🏨 **Recepcionista de hotel** &nbsp;·&nbsp; 💻 **Estudiante de DAM** &nbsp;·&nbsp;
 
 <a href="https://www.linkedin.com/in/frank-clemente-perret-gentil-163a05228/"><img src="https://img.shields.io/badge/LinkedIn-Frank%20Clemente-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
@@ -35,44 +35,30 @@ Por eso programo las herramientas que me gustaría tener en mi propio trabajo.
 
 ## 🛠️ Tecnologías y herramientas
 
-<table>
-  <tr>
-    <td><b>Lenguajes</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="100" alt="C#" title="C#" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="100" alt="HTML" title="HTML" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="100" alt="CSS" title="CSS" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Front</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blazor/blazor-original.svg" height="60" alt="Blazor" title="Blazor" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="60" alt="Bootstrap" title="Bootstrap" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Back</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="60" alt=".NET" title=".NET / ASP.NET Core" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" height="60" alt="Swagger" title="Swagger" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Base de datos</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="60" alt="SQL Server" title="SQL Server" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Herramientas</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-original.svg" height="60" alt="Visual Studio" title="Visual Studio" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="Git" title="Git" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" height="60" alt="Trello" title="Trello" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <b>💬 Lenguajes</b><br><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="55" height="55" alt="C#" title="C#" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55" height="55" alt="HTML" title="HTML" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55" height="55" alt="CSS" title="CSS" />
+</p>
+
+<p align="center">
+  <b>🎨 Front</b><br><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blazor/blazor-original.svg" width="55" height="55" alt="Blazor" title="Blazor" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="55" height="55" alt="Bootstrap" title="Bootstrap" />
+</p>
+
+<p align="center">
+  <b>⚙️ Back</b><br><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="55" height="55" alt=".NET / ASP.NET Core" title=".NET / ASP.NET Core" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="55" height="55" alt="Swagger" title="Swagger" />
+</p>
+
+<p align="center">
+  <b>🗄️ Base de datos</b><br><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="55" height="55" alt="SQL Server" title="SQL Server" />
+</p>
+
+<p align="center">
+  <b>🧰 Herramientas</b><br><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-original.svg" width="55" height="55" alt="Visual Studio" title="Visual Studio" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55" height="55" alt="Git" title="Git" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" width="55" height="55" alt="Trello" title="Trello" />
+</p>
 
 ## 🌱 Ahora mismo
 
