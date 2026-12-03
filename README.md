@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=D4A24C&center=true&vCenter=true&width=600&height=60&lines=Hola%2C+soy+Frank;Recepcionista+y+programador;Bienvenido+a+mi+GitHub" alt="Hola, soy Frank · Recepcionista y programador" />
 
-🏨 **Recepcionista de hotel** &nbsp;·&nbsp; 💻 **Estudiante de DAM** &nbsp;·&nbsp;
+💻 **Desarrollador de Aplicaciones Multiplataforma** &nbsp;·&nbsp; 🏨 Recepcionista de hotel &nbsp;·&nbsp; 📍 España
 
 <a href="https://www.linkedin.com/in/frank-clemente-perret-gentil-163a05228/"><img src="https://img.shields.io/badge/LinkedIn-Frank%20Clemente-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
@@ -10,11 +10,11 @@
 
 ---
 
-## 👨‍💼 Sobre mí
+## 🙋‍♂️ Sobre mí
 
-Trabajo cada día en la recepción de un hotel y estudio **Desarrollo de Aplicaciones Multiplataforma**.
-Conozco desde dentro los problemas del mostrador: colas en el check-in, papeles, datos que se escriben dos veces…
-Por eso programo las herramientas que me gustaría tener en mi propio trabajo.
+Soy **desarrollador de aplicaciones multiplataforma (DAM)** y trabajo sobre todo con **C# y el ecosistema .NET**.
+Me gusta construir aplicaciones completas, de principio a fin: base de datos, API, seguridad, interfaz y pruebas.
+Siempre con ganas de seguir aprendiendo y de crear software útil y bien hecho.
 
 ## 🚀 Proyecto destacado
 
