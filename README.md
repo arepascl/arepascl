@@ -10,7 +10,7 @@
 
 ---
 
-## 🙋‍♂️ Sobre mí
+## 👨‍💻 Sobre mí
 
 Soy **desarrollador de aplicaciones multiplataforma (DAM)** y trabajo sobre todo con **C# y el ecosistema .NET**.
 Me gusta construir aplicaciones completas, de principio a fin: base de datos, API, seguridad, interfaz y pruebas.
