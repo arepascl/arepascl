@@ -68,5 +68,5 @@ Siempre con ganas de seguir aprendiendo y de crear software útil y bien hecho.
 ---
 
 <div align="center">
-  <i>Gracias por pasarte por aquí</i> 👋
+  <i>Nos vemos en la Matrix</i> 👋
 </div>
