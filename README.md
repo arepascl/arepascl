@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=D4A24C&center=true&vCenter=true&width=600&height=60&lines=Hola%2C+soy+Frank;Recepcionista+y+programador;Bienvenido+a+mi+GitHub" alt="Hola, soy Frank · Recepcionista y programador" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=34D399&center=true&vCenter=true&width=600&height=60&lines=Hola%2C+soy+Frank;Recepcionista+y+programador;Bienvenido+a+mi+GitHub" alt="Hola, soy Frank · Recepcionista y programador" />
 
 💻 **Desarrollador de Aplicaciones Multiplataforma** &nbsp;·&nbsp; 🏨 Recepcionista de hotel &nbsp;·&nbsp; 📍 España
 
+<a href="https://arepascl.github.io"><img src="https://img.shields.io/badge/Mi%20portfolio-arepascl.github.io-0F7B5A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Mi portfolio" /></a>
+&nbsp;
 <a href="https://www.linkedin.com/in/frank-clemente-perret-gentil-163a05228/"><img src="https://img.shields.io/badge/LinkedIn-Frank%20Clemente-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 </div>
