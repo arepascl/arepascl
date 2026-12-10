@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=A7C080&center=true&vCenter=true&width=600&height=60&lines=Hola%2C+soy+Frank;Recepcionista+y+programador;Bienvenido+a+mi+GitHub" alt="Hola, soy Frank · Recepcionista y programador" />
 
-💻 **Desarrollador de Aplicaciones Multiplataforma** &nbsp;·&nbsp; 🧩 Full stack &nbsp;·&nbsp; 🏨 Recepcionista de hotel &nbsp;·&nbsp; 📍 España
+💻 **Estudiante de DAM** &nbsp;·&nbsp; 🧩 Full stack &nbsp;·&nbsp; 🏨 Recepcionista de hotel &nbsp;·&nbsp; 📍 España
 
 <a href="https://arepascl.github.io"><img src="https://img.shields.io/badge/Mi%20portfolio-arepascl.github.io-5C7A3E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Mi portfolio" /></a>
 &nbsp;
@@ -14,7 +14,7 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy **desarrollador de aplicaciones multiplataforma (DAM)** y trabajo sobre todo con **C# y el ecosistema .NET**.
+Soy **estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)** con prácticas en desarrollo de software, y trabajo sobre todo con **C# y el ecosistema .NET**.
 Me gusta construir aplicaciones completas, de principio a fin: base de datos, API, seguridad, interfaz y pruebas.
 Siempre con ganas de seguir aprendiendo y de crear software útil y bien hecho.
 
